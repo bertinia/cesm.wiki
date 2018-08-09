@@ -22,3 +22,5 @@ Update the CESM Quickstart guide
 * send a PR request with any updates
 * rebuild the html following the README instructions
 * copy the html to the gh-pages and update according to the README pages
+
+Add a release announcement to the forums
